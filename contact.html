@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-PK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact Us | The Style House</title>
+<meta name="description" content="Get in touch with The Style House for orders, sizing questions and feedback. Message us on WhatsApp or send the contact form.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.yourdomain.com/contact.html">
+<meta name="theme-color" content="#FAF6EF">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website"><meta property="og:site_name" content="The Style House"><meta property="og:locale" content="en_PK">
+<meta property="og:title" content="Contact Us | The Style House"><meta property="og:description" content="Get in touch with The Style House for orders, sizing questions and feedback. Message us on WhatsApp or send the contact form."><meta property="og:url" content="https://www.yourdomain.com/contact.html">
+<meta property="og:image" content="https://www.yourdomain.com/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Style House new arrivals">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Contact Us | The Style House"><meta name="twitter:description" content="Get in touch with The Style House for orders, sizing questions and feedback. Message us on WhatsApp or send the contact form."><meta name="twitter:image" content="https://www.yourdomain.com/img/og.jpg">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ContactPage", "name": "Contact The Style House", "url": "https://www.yourdomain.com/contact.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.yourdomain.com/"}, {"@type": "ListItem", "position": 2, "name": "Contact Us", "item": "https://www.yourdomain.com/contact.html"}]}</script>
+</head>
+<body data-page="contact">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="The Style House - home"><img src="img/logo.png" width="86" height="56" alt="The Style House logo"></a>
+  <nav aria-label="Main"><ul class="menu" id="menu"><li><a href="index.html">Home</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html" class=on aria-current=page>Contact Us</a></li></ul></nav>
+  <div class="tools">
+    <a class="icon-btn" href="gallery.html#saved" id="wishBtn" aria-label="Saved items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.600-7 10-7 10Z"/></svg><span class="badge" id="wishN">0</span></a>
+    <button class="icon-btn" id="cartBtn" aria-label="Open cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="badge" id="cartN">0</span></button>
+    <button class="icon-btn burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div></div></header>
+<main id="main">
+<div class="wrap page-head"><h1>Contact Us</h1><p class="lead">Questions, orders or feedback: send a message and we will reply soon.</p></div>
+  <div class="wrap contact-grid" style="padding-bottom:clamp(56px,8vw,110px)">
+    <div>
+      <form class="form" id="form" novalidate>
+        <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" placeholder="Your name"><span class="err"></span></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"><span class="err"></span></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="03XX-XXXXXXX"><span class="err"></span></div>
+        <div class="field"><label for="city">City</label><select id="city" name="city"><option value="">Select your city</option><option>Karachi</option><option>Lahore</option><option>Islamabad</option><option>Other</option></select><span class="err"></span></div>
+        <fieldset class="field"><legend>Gender</legend><div class="radios"><label><input type="radio" name="gender" value="male"><span>Male</span></label><label><input type="radio" name="gender" value="female"><span>Female</span></label></div><span class="err"></span></fieldset>
+        <div class="field"><label for="qty">Quantity (optional)</label><input id="qty" name="qty" type="number" min="1" placeholder="1"><span class="err"></span></div>
+        <div class="field full" id="order"><label for="msg">Message / feedback</label><textarea id="msg" name="message" rows="6" maxlength="400" placeholder="Tell us what you are looking for"></textarea><span class="count" id="cnt"></span><span class="err"></span></div>
+        <div class="field full"><button class="btn" type="submit">Send message</button></div>
+      </form>
+      <div class="success" id="ok"><h2>Thank you, <span id="okName"></span>.</h2><p>Your message is ready. Send it on WhatsApp for the fastest reply.</p><a class="btn gold" id="okWa" target="_blank" rel="noopener">Continue on WhatsApp</a></div>
+    </div>
+    <aside class="info-card"><h3>Visit or write</h3><ul>
+      <li><b>WhatsApp</b>Tap the green button, we reply quickly</li>
+      <li><b>Hours</b>Mon to Sat, 11am to 9pm</li>
+      <li><b>Cities</b>Karachi, Lahore, Islamabad</li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap foot">
+  <div><img src="img/logo.png" width="107" height="70" alt="" loading="lazy"><p style="max-width:34ch">Wear your confidence. Trendy, comfortable and affordable clothing for men and women.</p></div>
+  <nav aria-label="Footer"><p class="fh">Explore</p><ul><li><a href="index.html">Home</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li></ul></nav>
+  <div><p class="fh">Follow</p><ul><li><a href="#" rel="noopener">Facebook</a></li><li><a href="#" rel="noopener">Instagram</a></li><li><a href="#" rel="noopener">LinkedIn</a></li><li><a data-wa href="https://wa.me/923000000000" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+</div><div class="wrap legal">&copy; 2026 The Style House. All rights reserved.</div></footer>
+<noscript><p style="text-align:center;padding:14px;background:#EFE6D8">Cart and filters need JavaScript. You can still browse and message us on WhatsApp.</p></noscript>
+<script src="script.js"></script>
+</body>
+</html>
